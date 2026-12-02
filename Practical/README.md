@@ -505,7 +505,7 @@ Save the complete SQL statements in `student_management.sql` if you want to main
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Avinash Vaghasiya**
 
 Add your GitHub username, profile link, and repository URL here before publishing.
 
